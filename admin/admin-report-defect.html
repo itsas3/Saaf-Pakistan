@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report System Issue | Saaf Pakistan</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="report-defect.css">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <img src="assets/logo.png" alt="Saaf Pakistan Logo">
+            <span>Saaf Pakistan</span>
+        </div>
+        <nav class="sidebar-menu">
+            <a href="dashboard.html" class="menu-item">
+                <i class="ph-bold ph-squares-four"></i>
+                Dashboard
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-file-text"></i>
+                Reports
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-map-trifold"></i>
+                City Map
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-shield-check"></i>
+                Verification Queue
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-truck"></i>
+                Cleanup Teams
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-chart-line-up"></i>
+                Analytics
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-users"></i>
+                Users
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-gift"></i>
+                Rewards
+            </a>
+            <a href="defect-management.html" class="menu-item active">
+                <i class="ph-bold ph-warning-circle"></i>
+                Defects
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-gear"></i>
+                Settings
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-wrapper">
+        <!-- Header -->
+        <header class="header">
+            <div class="search-bar">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Search components, modules, or issues...">
+            </div>
+
+            <div class="header-actions">
+                <div class="notif-bell">
+                    <i class="ph-bold ph-bell"></i>
+                    <span class="notif-badge">3</span>
+                </div>
+                <div class="profile-section">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <p style="font-weight: 600; font-size: 14px;">Gov Admin</p>
+                        <p style="font-size: 12px; color: var(--text-muted);">Municipal Authority</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Body -->
+        <div class="dashboard-content">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Report System Issue</h2>
+                    <p style="color: var(--text-muted); font-size: 14px; margin-top: 5px;">Help us improve the Saaf
+                        Pakistan platform by reporting bugs or technical glitches.</p>
+                </div>
+
+                <form class="defect-form">
+                    <div class="form-grid">
+                        <!-- Defect Title -->
+                        <div class="form-group full-width">
+                            <label for="defect-title">Defect Title</label>
+                            <input type="text" id="defect-title"
+                                placeholder="e.g., Map markers not updating in real-time" required>
+                        </div>
+
+                        <!-- Module Dropdown -->
+                        <div class="form-group">
+                            <label for="module">Module or Section</label>
+                            <select id="module" required>
+                                <option value="" disabled selected>Select Module</option>
+                                <option value="citizen-app">Citizen Mobile App</option>
+                                <option value="admin-dashboard">Admin Dashboard</option>
+                                <option value="api">API / Backend</option>
+                                <option value="auth">Authentication System</option>
+                                <option value="map">GIS / Map Integration</option>
+                                <option value="rewards">Rewards & Gamification</option>
+                            </select>
+                        </div>
+
+                        <!-- Assigned Team -->
+                        <div class="form-group">
+                            <label for="team">Assigned Team</label>
+                            <select id="team">
+                                <option value="" disabled selected>Select Team</option>
+                                <option value="frontend">Frontend Team</option>
+                                <option value="backend">Backend Team</option>
+                                <option value="qa">QA / Testing Team</option>
+                                <option value="devops">DevOps Team</option>
+                                <option value="infrastructure">Infrastructure</option>
+                            </select>
+                        </div>
+
+                        <!-- Priority & Severity -->
+                        <div class="form-group">
+                            <label for="priority">Priority Level</label>
+                            <select id="priority" required>
+                                <option value="low">Low - Minor issue</option>
+                                <option value="medium" selected>Medium - Normal workflow</option>
+                                <option value="high">High - Immediate attention</option>
+                                <option value="critical">Critical - System blocker</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="severity">Severity Level</label>
+                            <select id="severity" required>
+                                <option value="cosmetic">Cosmetic / Visual</option>
+                                <option value="minor">Minor Functionality</option>
+                                <option value="major" selected>Major Functionality</option>
+                                <option value="blocker">System Blocker</option>
+                            </select>
+                        </div>
+
+                        <!-- Defect Description -->
+                        <div class="form-group full-width">
+                            <label for="description">Defect Description</label>
+                            <textarea id="description"
+                                placeholder="Provide a detailed description of the issue..."></textarea>
+                        </div>
+
+                        <!-- Steps to Reproduce -->
+                        <div class="form-group full-width">
+                            <label for="steps">Steps to Reproduce</label>
+                            <textarea id="steps"
+                                placeholder="1. Open the dashboard&#10;2. Click on the City Map..."></textarea>
+                        </div>
+
+                        <!-- Expected vs Actual -->
+                        <div class="form-group">
+                            <label for="expected">Expected Result</label>
+                            <input type="text" id="expected" placeholder="What should have happened?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="actual">Actual Result</label>
+                            <input type="text" id="actual" placeholder="What actually happened?">
+                        </div>
+
+                        <!-- Browser Info -->
+                        <div class="form-group">
+                            <label for="browser-info">Browser or Device Information</label>
+                            <input type="text" id="browser-info" placeholder="e.g., Chrome v121, Android 14">
+                        </div>
+
+                        <!-- Screenshot Upload -->
+                        <div class="form-group">
+                            <label>Screenshot Upload</label>
+                            <div class="upload-box">
+                                <i class="ph ph-cloud-arrow-up"></i>
+                                <p>Click to upload or drag and drop</p>
+                                <p style="font-size: 11px;">PNG, JPG up to 10MB</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Submit Defect Report</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

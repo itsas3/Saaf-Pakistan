@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authority Login | Saaf Pakistan</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="login-container">
+        <!-- Left Panel: Illustration -->
+        <div class="illustration-panel">
+            <img src="assets/illustration.png" alt="Clean City Illustration">
+            <h2>Keeping Pakistan Saaf</h2>
+            <p>Empowering municipal authorities to build a cleaner, greener future for our citizens.</p>
+        </div>
+
+        <!-- Right Panel: Login Card -->
+        <div class="login-panel">
+            <div class="logo-section">
+                <img src="assets/logo.png" alt="Saaf Pakistan Logo">
+                <h1>Authority Login</h1>
+            </div>
+
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="e.g. admin@saafpakistan.gov.pk" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox"> Remember Me
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="login-button">Login</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        document.querySelector('.login-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            // Simple redirection for demo
+            window.location.href = 'dashboard.html';
+        });
+    </script>
+</body>
+
+</html>

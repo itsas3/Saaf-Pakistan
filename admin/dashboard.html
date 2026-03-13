@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Saaf Pakistan</title>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <img src="assets/logo.png" alt="Saaf Pakistan Logo">
+            <span>Saaf Pakistan</span>
+        </div>
+        <nav class="sidebar-menu">
+            <a href="#" class="menu-item active">
+                <i class="ph-bold ph-squares-four"></i>
+                Dashboard
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-file-text"></i>
+                Reports
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-map-trifold"></i>
+                City Map
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-shield-check"></i>
+                Verification Queue
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-truck"></i>
+                Cleanup Teams
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-chart-line-up"></i>
+                Analytics
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-users"></i>
+                Users
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-gift"></i>
+                Rewards
+            </a>
+            <a href="defect-management.html" class="menu-item">
+                <i class="ph-bold ph-warning-circle"></i>
+                Defects
+            </a>
+            <a href="#" class="menu-item">
+                <i class="ph-bold ph-gear"></i>
+                Settings
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-wrapper">
+        <!-- Header -->
+        <header class="header">
+            <div class="search-bar">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Search reports, areas, or authorities...">
+            </div>
+
+            <div class="header-actions">
+                <div class="notif-bell">
+                    <i class="ph-bold ph-bell"></i>
+                    <span class="notif-badge">3</span>
+                </div>
+                <div class="profile-section">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <p style="font-weight: 600; font-size: 14px;">Gov Admin</p>
+                        <p style="font-size: 12px; color: var(--text-muted);">Municipal Authority</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Body -->
+        <div class="dashboard-content">
+            <!-- Statistics Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon stat-today">
+                        <i class="ph-bold ph-calendar"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>124</h3>
+                        <p>Total Reports Today</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-pending">
+                        <i class="ph-bold ph-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>42</h3>
+                        <p>Pending Verification</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-progress">
+                        <i class="ph-bold ph-truck"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>18</h3>
+                        <p>Reports In Progress</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon stat-resolved">
+                        <i class="ph-bold ph-check-circle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>64</h3>
+                        <p>Reports Resolved</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- City Map Section -->
+            <section class="map-section">
+                <div class="section-header">
+                    <h2 class="section-title">City Waste Map - Islamabad</h2>
+                    <div class="action-btn">View Full Map</div>
+                </div>
+                <div class="map-container">
+                    <!-- Map Background with Grid -->
+                    <svg width="100%" height="100%" viewBox="0 0 800 450" style="position: absolute; top: 0; left: 0;">
+                        <rect width="800" height="450" fill="#E3F2FD" />
+                        <g stroke="#BBDEFB" stroke-width="0.5">
+                            <path
+                                d="M50 0 v450 M100 0 v450 M150 0 v450 M200 0 v450 M250 0 v450 M300 0 v450 M350 0 v450 M400 0 v450 M450 0 v450 M500 0 v450 M550 0 v450 M600 0 v450 M650 0 v450 M700 0 v450 M750 0 v450" />
+                            <path
+                                d="M0 50 h800 M0 100 h800 M0 150 h800 M0 200 h800 M0 250 h800 M0 300 h800 M0 350 h800 M0 400 h800" />
+                        </g>
+                    </svg>
+
+                    <!-- Mock Markers - Positions preserved, styles updated via CSS -->
+                    <div class="map-marker marker-pending" style="top: 20%; left: 30%;"></div>
+                    <div class="map-marker marker-review" style="top: 45%; left: 55%;"></div>
+                    <div class="map-marker marker-progress" style="top: 70%; left: 20%;"></div>
+                    <div class="map-marker marker-resolved" style="top: 15%; left: 80%;"></div>
+                    <div class="map-marker marker-pending" style="top: 60%; left: 65%;"></div>
+                    <div class="map-marker marker-resolved" style="top: 40%; left: 40%;"></div>
+
+                    <div class="map-legend">
+                        <div class="legend-item">
+                            <div class="legend-dot marker-pending"
+                                style="border-radius: 50% 50% 50% 0; transform: rotate(-45deg); width: 10px; height: 10px;">
+                            </div> Pending
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot marker-review"
+                                style="border-radius: 50% 50% 50% 0; transform: rotate(-45deg); width: 10px; height: 10px;">
+                            </div> Under Review
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot marker-progress"
+                                style="border-radius: 50% 50% 50% 0; transform: rotate(-45deg); width: 10px; height: 10px;">
+                            </div> In Progress
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot marker-resolved"
+                                style="border-radius: 50% 50% 50% 0; transform: rotate(-45deg); width: 10px; height: 10px;">
+                            </div> Resolved
+                        </div>
+                    </div>
+
+                    <p style="color: var(--secondary-color); font-weight: 600; z-index: 10;">Interactive Dashboard Map
+                        Loaded</p>
+                </div>
+            </section>
+
+            <!-- Recent Reports Table -->
+            <section class="table-section">
+                <div class="section-header">
+                    <h2 class="section-title">Recent Reports</h2>
+                    <div class="action-btn" style="color: var(--primary-color);">Filter & Sort</div>
+                </div>
+                <table class="recent-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Photo</th>
+                            <th>Waste Type</th>
+                            <th>Location</th>
+                            <th>Submitted</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="report-id">#PK-9021</td>
+                            <td>
+                                <div style="width: 45px; height: 45px; background: #ddd; border-radius: 8px;"></div>
+                            </td>
+                            <td>Organic Waste</td>
+                            <td>Blue Area, Sector F-6</td>
+                            <td>12 mins ago</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                            <td><button class="action-btn">Review</button></td>
+                        </tr>
+                        <tr>
+                            <td class="report-id">#PK-8945</td>
+                            <td>
+                                <div style="width: 45px; height: 45px; background: #ddd; border-radius: 8px;"></div>
+                            </td>
+                            <td>Plastic/Litter</td>
+                            <td>Centaurus Mall Area</td>
+                            <td>1 hour ago</td>
+                            <td><span class="status-badge status-progress">In Progress</span></td>
+                            <td><button class="action-btn">Track</button></td>
+                        </tr>
+                        <tr>
+                            <td class="report-id">#PK-8890</td>
+                            <td>
+                                <div style="width: 45px; height: 45px; background: #ddd; border-radius: 8px;"></div>
+                            </td>
+                            <td>Construction Debris</td>
+                            <td>Sector I-9/3</td>
+                            <td>3 hours ago</td>
+                            <td><span class="status-badge status-resolved">Resolved</span></td>
+                            <td><button class="action-btn">View</button></td>
+                        </tr>
+                        <tr>
+                            <td class="report-id">#PK-8872</td>
+                            <td>
+                                <div style="width: 45px; height: 45px; background: #ddd; border-radius: 8px;"></div>
+                            </td>
+                            <td>Hazardous Waste</td>
+                            <td>Pindi Road Extension</td>
+                            <td>Yesterday</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                            <td><button class="action-btn">Review</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
